@@ -10,7 +10,7 @@ Building intelligent robots, drones, and AI-driven systems — from CAD and circ
 
 ### 🚀 About Me
 
-I'm a second-year B.Tech student in Robotics and Automation Engineering at Walchand College of Engineering, Sangli (autonomous institute, affiliated with Shivaji University).
+I'm a Third-year B.Tech student in Robotics and Automation Engineering at Walchand College of Engineering, Sangli (autonomous institute, affiliated with Shivaji University).
 
 My work spans **drones, robotics, and AI-driven systems**, with hands-on experience across hardware prototyping, simulation, and software development. I like taking ideas from a Fusion 360 sketch, through embedded hardware, all the way to a working autonomous system.
 
