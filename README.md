@@ -1,3 +1,5 @@
+<img width="1774" height="887" alt="ChatGPT Image Aug 1, 2026, 09_30_12 PM" src="https://github.com/user-attachments/assets/df51ce1e-9d8d-4608-9626-5c0b66961291" />
+
 ### Hi 👋, I'm Vikas
 
 **Robotics & Automation Engineering Student • Drone & AI Systems Builder • Hardware-to-Software Prototyper**
