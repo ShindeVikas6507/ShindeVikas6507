@@ -14,7 +14,7 @@ I'm a second-year B.Tech student in Robotics and Automation Engineering at Walch
 
 My work spans **drones, robotics, and AI-driven systems**, with hands-on experience across hardware prototyping, simulation, and software development. I like taking ideas from a Fusion 360 sketch, through embedded hardware, all the way to a working autonomous system.
 
-CGPA: 9.09/10
+CGPA: 8.97/10
 
 ---
 
@@ -57,11 +57,7 @@ Suction-BLDC-powered wall-painting robot, with custom thrust and weight-capacity
 **🔋 Predictive Battery Swap Station**
 A maintenance station concept using ML-based battery health prediction.
 
-**🥊 Robo War Bot**
-Competitive combat robot built for robotics tournaments.
 
-**⛳ Autonomous Golf Cart**
-Exploring autonomous vehicles for controlled environments — campuses, warehouses, and golf courses — focused on transportation efficiency and safety.
 
 ---
 
@@ -69,8 +65,7 @@ Exploring autonomous vehicles for controlled environments — campuses, warehous
 
 - Advanced ROS 2 & robot navigation
 - Control Systems (NPTEL)
-- AWS AI Practitioner (AIF-C01)
-- Linux for Robotics (The Construct — ROSDS)
+
 
 ---
 
