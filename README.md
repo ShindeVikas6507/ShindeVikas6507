@@ -4,7 +4,7 @@
 
 **Robotics & Automation Engineering Student • Drone & AI Systems Builder • Hardware-to-Software Prototyper**
 
-Building intelligent robots, drones, and AI-driven systems — from CAD and circuits to code and simulation.
+Building intelligent robots, drones, and AI-driven systems from CAD and circuits to code and simulation.
 
 ---
 
